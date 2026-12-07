@@ -1,0 +1,10 @@
+{
+  "is_active": true,
+  "maintenance_message": "نقوم حالياً بأعمال صيانة وتطوير لتحسين الخدمة. يرجى المحاولة لاحقاً.",
+  "latest_version": 1,
+  "force_update": false,
+  "update_url": "https://adelgomaasaad.lovable.app/",
+  "changelog": "• تحسين سرعة التحميل\n• إضافة صفحة تطبيقات المطور والتقييم",
+  "developer_store_url": "https://adelgomaasaad.lovable.app/",
+  "rate_app_url": "https://adelgomaasaad.lovable.app/"
+}
